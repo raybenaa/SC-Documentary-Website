@@ -1,4 +1,4 @@
-# SC-RDP_Documentary-Website
+# SC_Documentary-Website
 # Markdown syntax guide
 
 ## Headers
