@@ -9,7 +9,7 @@ Having been introduced to the 7-DoF AgileX NERO robotic arm and its safety const
 
 → OnShape software for 3-D design corresponding to the use of the robotic arm in presentation
 
-## ALOHA
+## Introduction to ALOHA (A Low-Cost Open-Source Hardware System for Bimanual Teleoperation)
 Consists of the ViperX robot [follower] and a teleoperation system, involving a WindowX robot [leader] for joint-space mapping. 
 Teleoperation system: joint-space mapping using a smaller robot instead of task-space mapping. 
 Why is this effective?
