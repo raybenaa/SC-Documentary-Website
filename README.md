@@ -2,8 +2,11 @@
 
 ## Introduction
 Having been introduced to the 7-DoF AgileX NERO robotic arm and its safety constraints, we sought to understand:
+
 → Action Chunking with Transformers and its limitations
+
 → Python environment for dependency/version management and isolation
+
 → OnShape software for 3-D design corresponding to the use of the robotic arm in presentatin
 
 ## ALOHA
