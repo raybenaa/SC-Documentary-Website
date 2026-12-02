@@ -7,7 +7,7 @@ Having been introduced to the 7-DoF AgileX NERO robotic arm and its safety const
 
 → Python environment for dependency/version management and isolation
 
-→ OnShape software for 3-D design corresponding to the use of the robotic arm in presentatin
+→ OnShape software for 3-D design corresponding to the use of the robotic arm in presentation
 
 ## ALOHA
 Consists of the ViperX robot [follower] and a teleoperation system, involving a WindowX robot [leader] for joint-space mapping. 
