@@ -3,11 +3,11 @@
 ## Introduction
 Having been introduced to the 7-DoF AgileX NERO robotic arm and its safety constraints, we sought to understand:
 
-→ Action Chunking with Transformers and its limitations
+- Action Chunking with Transformers and its limitations
 
-→ Python environment for dependency/version management and isolation
+- Python environment for dependency/version management and isolation
 
-→ OnShape software for 3-D design corresponding to the use of the robotic arm in presentation
+- OnShape software for 3-D design corresponding to the use of the robotic arm in presentation
 
 ## Introduction to ALOHA (A Low-Cost Open-Source Hardware System for Bimanual Teleoperation)
 Consists of the ViperX robot [follower] and a teleoperation system, involving a WindowX robot [leader] for joint-space mapping. 
