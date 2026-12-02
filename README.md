@@ -22,7 +22,7 @@ The policy predicts a chunk of future actions -- typically 50-100 timesteps -- r
 When a policy predicts one action at a time, small errors nudge the robot into situations slightly unlike anything it saw in training, where its next prediction is a little worse, and these mistakes compound until the robot drifts off course. By predicting a coherent chunk of actions at once, the policy produces smoother motion and shortens the effective decision horizon, which reduces how quickly errors can accumulate.
 ![Alt text](https://i.postimg.cc/4y9WJg8W/image.png)
 
-# Problems with current robots
+### Problems with current robots
 With the robots themselves: Fine manipulation tasks are difficult and expensive, requiring accurate sensors and careful calibration. 
 → Solution: Use end-to-end imitation learning to enable low-cost and imprecise hardware to perform these tasks via teleoperation! 2 components of the system: 
 #1 Teleoperation system + #2 Imitation learning algorithm
