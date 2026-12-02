@@ -42,8 +42,7 @@ Collect human demonstrations: joint positions of leader robot (from human operat
 Train ACT to predict a sequence of future actions given current observations.
 → Solution: (part of ACT) Temporal ensembling, where the robot queries the policy more frequently (at every timestep), and averages the overlapping action chunks. This prevents jerky robot motion when a new environment observation is input every ? steps.
 
----> Modelling human data
-Learning from noisy human demonstrations, where humans can use different trajectories to solve the same task, affecting the ‘data’ collected by the ALOHA.
+---> Modelling human data: Learning from noisy human demonstrations, where humans can use different trajectories to solve the same task, affecting the ‘data’ collected by the ALOHA.
 Attempted to solve by using the action chunking policy as a generative model, to generate an action sequence based on current observations.
 But when swapping from scripted to human data on ACT, there was a drop in performance, causing the imitation learning to become harder.
 
@@ -55,5 +54,9 @@ LINK: dependent on camera quality > input information!
 ![Alt text](https://i.postimg.cc/TYbsxrF2/image.png)
 
 ## Python environments
+A Python environnment refers to a self contained directory tree, isolated environment on your laptop which helps to manage project specific dependencies without affecting other projects/original global installation. It has its own Python interpreter for different language vers anbd set of installed packages.
+
+It can be formulaically expressed such that another individual can run the code exactly to have a precise matching environment (environment management). Projects are thus more portable and reproducible. It also prevents package version conflicts between projects, due to constant updates in both the Python programming language and in improved package versions. It enables testing with Python versions while keeping the systemic Python installation free of unpredictable error.
+
 
 This web site is using `markedjs/marked`.
