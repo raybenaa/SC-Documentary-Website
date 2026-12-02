@@ -68,3 +68,6 @@ LINK: dependent on camera quality > input information!
 A Python environnment refers to a self contained directory tree, isolated environment on your laptop which helps to manage project specific dependencies without affecting other projects/original global installation. It has its own Python interpreter for different language vers anbd set of installed packages.
 
 It can be formulaically expressed such that another individual can run the code exactly to have a precise matching environment (environment management). Projects are thus more portable and reproducible. It also prevents package version conflicts between projects, due to constant updates in both the Python programming language and in improved package versions. It enables testing with Python versions while keeping the systemic Python installation free of unpredictable error.
+
+## Using OnShape
+![Alt text](https://i.postimg.cc/QC1vf1r3/image.png)
