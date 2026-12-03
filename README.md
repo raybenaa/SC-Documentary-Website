@@ -3,6 +3,7 @@
 ## Introduction
 Having been introduced to the 7-DoF AgileX NERO robotic arm and its safety constraints, we sought to understand:
 
+- Website design for documentation purposes
 - Action Chunking with Transformers and its limitations
 - Python environment for dependency/version management and isolation
 - OnShape software for 3-D design and laser cutting corresponding to the use of the robotic arm in presentation
@@ -69,8 +70,11 @@ A Python environnment refers to a self contained directory tree, isolated enviro
 
 It can be formulaically expressed such that another individual can run the code exactly to have a precise matching environment (environment management). Projects are thus more portable and reproducible -> can be utilised on different devices without reading error. It also prevents package version conflicts between projects, due to constant updates in both the Python programming language and in improved package versions (dependency management). It enables testing with Python versions while keeping the systemic Python installation free of unpredictable error.
 
+In the applications of the robotic arm, lack of consistent digital environment may give rise to deployment errors, especially on different devices and at different time periods where updates have been made. 
+
 
 ## 3-D printing and laser cutting
 ![Alt text](https://i.postimg.cc/kgXBvbj8/image.png)
+
 Using of OnShape to formulate both 2-D and 3-D designs with setting of exact dimensions
 
