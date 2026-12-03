@@ -78,3 +78,5 @@ In the applications of the robotic arm, lack of consistent digital environment m
 
 Using of OnShape to formulate both 2-D and 3-D designs with setting of exact dimensions
 
+## Daisy-chaining in industrial sensors
+
