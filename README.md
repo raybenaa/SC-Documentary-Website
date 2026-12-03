@@ -4,10 +4,10 @@
 Having been introduced to the 7-DoF AgileX NERO robotic arm and its safety constraints, we sought to understand:
 
 - Action Chunking with Transformers and its limitations
-
 - Python environment for dependency/version management and isolation
+- OnShape software for 3-D design and laser cutting corresponding to the use of the robotic arm in presentation
+- AI-enhanced coding of interactive minigames 
 
-- OnShape software for 3-D design corresponding to the use of the robotic arm in presentation
 
 ## Introduction to ALOHA (A Low-Cost Open-Source Hardware System for Bimanual Teleoperation)
 Consists of the ViperX robot [follower] and a teleoperation system, involving a WindowX robot [leader] for joint-space mapping. 
@@ -69,5 +69,8 @@ A Python environnment refers to a self contained directory tree, isolated enviro
 
 It can be formulaically expressed such that another individual can run the code exactly to have a precise matching environment (environment management). Projects are thus more portable and reproducible -> can be utilised on different devices without reading error. It also prevents package version conflicts between projects, due to constant updates in both the Python programming language and in improved package versions (dependency management). It enables testing with Python versions while keeping the systemic Python installation free of unpredictable error.
 
-## Using OnShape
-![Alt text](https://i.postimg.cc/QC1vf1r3/image.png)
+
+## 3-D printing and laser cutting
+![Alt text](https://i.postimg.cc/kgXBvbj8/image.png)
+Using of OnShape to formulate both 2-D and 3-D designs with setting of exact dimensions
+
