@@ -1,4 +1,4 @@
-# SC_Documentary-Website
+<img width="637" height="98" alt="image" src="https://github.com/user-attachments/assets/37c0a655-6ca1-4be9-936d-a49c980cb4d2" /># SC_Documentary-Website
 
 ## Introduction
 Having been introduced to the 7-DoF AgileX NERO robotic arm and its safety constraints, we sought to understand:
@@ -139,3 +139,6 @@ ie. autoencoders, masked modelling.
 ![Alt text](https://i.postimg.cc/hPBRWvGR/image.png)
 ![Alt text](https://i.postimg.cc/C1qX9pT8/image.png)
 > Most important factors regarding keeping the environment constant were the table texture and the camera orientation. The paper posits that this is due to the fact that these 2 factors are continuous by nature, learning to a generalisation gap (difference between new environment and old).
+<img width="637" height="98" alt="image" src="https://github.com/user-attachments/assets/f3b05842-3ad0-4b42-bd6b-b5f1f4315731" />
+<img width="632" height="124" alt="image" src="https://github.com/user-attachments/assets/8470bd37-db1f-46b2-8421-88483172de09" />
+> Observation space matters: The environment is important, especially the camera quality, and pixel shift randomization. Temporal abstraction (in the context of ACT, action chunking) effectiveness is emphasized. In imitation learning, the diversity/number of environments it’s exposed to matters more than the absolute number of demonstrations.
