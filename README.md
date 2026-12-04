@@ -76,15 +76,22 @@ In the applications of the robotic arm, lack of consistent digital environment m
 ## 3-D printing and laser cutting
 ![Alt text](https://i.postimg.cc/kgXBvbj8/image.png)
 
-Using of OnShape to formulate both 2-D and 3-D designs with setting of exact dimensions
+Using of OnShape to formulate both 2-D and 3-D designs with setting of exact dimensions. For the Universal Laser Systems interfaces, the Universal Control Panel (UCP) and Laser System Manager (LSM), it involves the uploading of a DXF file to the computer and the modification of power, speed and PPI (pulses per inch). This enables us to cut differently coloured lines, fully cut through or raster engrave. 
+
+One limitation encountered was aligning the uploaded file to the correct spatial positioning on the material being cut. As the image layout shifts from the original document to the Laser Systems interface, the pointer has to be manually corrected, which may give rise to inconsistency in printing due to visual error, as well as additional time taken.
+
+![Alt text](https://cdn.shopify.com/s/files/1/0575/4034/6040/files/universal-features-2.jpg?v=1725526377)
+
+
 
 
 ## Daisy-chaining in industrial sensors
 ![Alt text](https://robotis.us/cdn/shop/articles/dxl-actuator-5-1_d780a6ea-fca2-46e6-84f0-fb0f060d0c0e.png?v=1782882860)
+![Alt text](https://cdn.shopify.com/s/files/1/0668/4160/8391/files/YG_blog_image_5b54c59c.jpg?v=1778756768)
 
-Daisy chaining describes a configuration where devices are connected in sequence or a chain. In this case, multiple joint actuators (smart servos) can be linked and the entire chain can be controlled through one communications line, without each servo being individually connected to the main controller. Servo motors are high-precision control devices that help convert electrical signals into precise mechanical movement. After the NERO arms are connected via CAN bus with a CAN communication cable, the controller sends data packets over the shared CAN bus with each joint actuator having its own unique ID stored in its memory and local motor control ensuring it only reacts to commands addressed to it.
+Daisy chaining describes a configuration where devices are connected in sequence or a chain, where each device connects to the next. In this case, multiple joint actuators (smart servos) can be linked and the entire chain can be controlled through one communications line, without each servo being individually connected to the main controller. Servo motors are high-precision control devices that help convert electrical signals into precise mechanical movement. After the NERO arms are connected via CAN bus with a CAN communication cable, the controller sends data packets over the shared CAN bus with each joint actuator having its own unique ID stored in its memory and local motor control ensuring it only reacts to commands addressed to it.
 
-The main advantage of the system is reducing cable clutter due to the lower wire bulk, as only one central cable is needed. Additionally, scalability is more accessible given that the system does not need to be rewired in order to add a device to the end of the daisy chain.
+The main advantage of the system is reducing cable clutter due to the lower wire bulk, as only one central cable is needed. Additionally, scalability is more accessible given that the system does not need to be rewired in order to add a device to the end of the daisy chain. Troubleshooting and maintenance is often easier due to the streamlined wiring layout instead of point-to-point wiring (connecting components directly via wires soldered to each other, tube sockets, jacks or terminal strips).
 
-However, due to the single connection along the chain, any one intermediate disconnecting will disconnect devices further down the chain. 
+However, due to the single connection along the chain, any one intermediate disconnecting will disconnect devices further down the chain, since each device receives power or data from the previous device and passes it to the next. Signal integrity can also be reduced due to the signal being passed through multiple devices, as opposed to each device being connected individually. The singular data pathway also limits the shared bandwidth, which may reduce resolution and processing speed. While devices can be connected to the end to the chain, there exists the requirement that they must be hardware compatible with compatible pass-through ports.
 
