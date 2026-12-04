@@ -82,6 +82,7 @@ One limitation encountered was aligning the uploaded file to the correct spatial
 ![Alt text](https://cdn.shopify.com/s/files/1/0575/4034/6040/files/universal-features-2.jpg?v=1725526377)
 
 Another limitation we encountered was the inability to precisely match the edges of cut acrylic in creating notches. In order to correct for this, we found that the design had to be adjusted for kerf, which describes the material removed by a tool (laser cutter). The kerf, which in laser cutting is the gap of material removed by the beam, varies based on the material being cut, the thickness of the material, and the settings used, such as speed, power and PPI. As the beam runs along the center of the path, it removes material from either side of the line rather than directly beneath the line as per the design. Rather than directly apply a Kerf offset, which would expand or shrink the border to ensure the edges are perfectly matched based on if the Kerf Offset values are positive (expand border) or negative (shrink border), we adjusted for this for aspects such as the gap for the robotic arm's clamp, manually decreasing the border printing size.
+
 ![Alt text](https://docs.lightburnsoftware.com/2.2/img/Diag-Kerf-Overview.png)
 ![Alt text](https://docs.lightburnsoftware.com/2.2/img/Diag-Kerf-OffsetComparison.png)
 
@@ -102,5 +103,37 @@ An autoencoder network is essentially 2 connected networks, #1 encoder and #2 de
 * For use: Discovers latent variables of input data using ML. During training, it learns which latent variables can be used to accurately reconstruct the input, e.g. feature extraction (data compression, image denoising, anomaly detection, facial recognition).
   * CVAEs (conditional) and AAEs (adversarial) adopt autoencoder architecture for use in generative tasks, like image generation or generating time series data.
 * Autoencoder vs Encoder-decoder frameworks: Autoencoders are a type of encoder-decoder model that’s considered to engage in ‘self supervised learning’. The former is generally reconstructive, while the latter’s output is different from the input.
+
+### VAE (variational autoencoder)
+This refers to generative models that learn a smooth, probabilistic latent space to generate new data in the form of variations of the input data they’re trained in. It enables the specific alteration of data to obtain variations on existing data. Note that these variations are ‘random’; they just ‘look like’ the training data.
+* CVAE: conditional variational autoencoder. It generates an action sequence conditioned on current observation, and acts like an encoder-decoder with conditions. It adds condition labels (in input) to control what data is generated, where you can control the type of output you get!
+* VAE vs CVAE:
+  * VAE: input (data) → output (random, looks like the input data, albeit with random variations)
+  * CVAE: input (data + condition) → output (constrained by condition set)
+
+### Link to ACT
+ACT is trained as a conditional VAE (CVAE)! The encoder of the CVAE compresses the action sequence and joint information to generate an action sequence conditioned on current observations. CVAE has an encoder-decoder as it’s an autoencoder. The decoder portion of the CVAE is the policy in question. The condition is the camera and joint information, while the style variable is the code that shows how the human moves during the teleoperation demonstration.
+
+## Latent space
+Latent space: compressed representation of data points preserving only essential features that inform the input data’s underlying structure, expressing complex data in efficient and meaningful ways. Collectively, latent variables of a given set of input data is known as latent space.
+* Space: specific mode of mapping, comparing, sampling data points. Input = possibilities included in input data, output = possibilities for output.
+In machine learning, data points are represented (embedded) numerically, oftentimes as vectors, and are called vector embeddings. 
+These vector embeddings are often used as input by ML algorithms.
+* Vector embedding space = space where data points are compared by vectors.
+* Latent variables: underlying characteristics that inform how data is distributed, but is often not observable.
+* Analogy: something that influences the measured variable but that goes unmeasured.
+
+## Machine learning and types
+1. Supervised machine learning
+Model is trained on a labelled dataset, ie. target/outcome variable is known.
+> Example: training a model to predict whether an animal is a cat or a dog based off labelled cat/dog pictures.
+2. Unsupervised machine learning
+Model draws inferences from unlabelled datasets to facilitate exploratory data analysis (find hidden patterns, groups, relationships) to enable pattern recognition and predictive modelling. ie. cluster analysis, dimensionality reduction techniques and association rule learning.
+> Example: grouping labelless customer data into customers of similar groups based on purchase behaviour.
+. Self-supervised machine learning
+Models generate their own labels from raw data, learning by predicting parts of data from other parts. 
+ie. autoencoders, masked modelling.
+> Example: predicting masked words in sentences by using surrounding context as supervision, helping them to learn language without labelling.
+
 
 
