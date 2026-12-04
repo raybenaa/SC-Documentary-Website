@@ -135,5 +135,7 @@ Models generate their own labels from raw data, learning by predicting parts of 
 ie. autoencoders, masked modelling.
 > Example: predicting masked words in sentences by using surrounding context as supervision, helping them to learn language without labelling.
 
-
-
+## Physical environment for robotic arm operation
+![Alt text](https://i.postimg.cc/hPBRWvGR/image.png)
+![Alt text](https://i.postimg.cc/C1qX9pT8/image.png)
+> Most important factors regarding keeping the environment constant were the table texture and the camera orientation. The paper posits that this is due to the fact that these 2 factors are continuous by nature, learning to a generalisation gap (difference between new environment and old).
