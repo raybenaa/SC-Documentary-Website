@@ -135,6 +135,13 @@ Models generate their own labels from raw data, learning by predicting parts of 
 ie. autoencoders, masked modelling.
 > Example: predicting masked words in sentences by using surrounding context as supervision, helping them to learn language without labelling.
 
+## Imitation learning
+1. DAgger (Dataset aggregation)
+<img width="653" height="283" alt="image" src="https://github.com/user-attachments/assets/924680e6-9c1f-423d-b38b-cf0da3087567" />
+
+2. BC (Behavioural cloning)
+<img width="629" height="307" alt="image" src="https://github.com/user-attachments/assets/fbf5d908-a9b0-4bfe-a3e4-da0e0593470c" />
+
 ## Physical environment for robotic arm operation
 ![Alt text](https://i.postimg.cc/hPBRWvGR/image.png)
 ![Alt text](https://i.postimg.cc/C1qX9pT8/image.png)
