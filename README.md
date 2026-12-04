@@ -78,5 +78,12 @@ In the applications of the robotic arm, lack of consistent digital environment m
 
 Using of OnShape to formulate both 2-D and 3-D designs with setting of exact dimensions
 
+
 ## Daisy-chaining in industrial sensors
+![Alt text](https://robotis.us/cdn/shop/articles/dxl-actuator-5-1_d780a6ea-fca2-46e6-84f0-fb0f060d0c0e.png?v=1782882860)
+Daisy chaining describes a configuration where devices are connected in sequence or a chain. In this case, multiple joint actuators (smart servos) can be linked and the entire chain can be controlled through one communications line, without each servo being individually connected to the main controller. Servo motors are high-precision control devices that help convert electrical signals into precise mechanical movement. After the NERO arms are connected via CAN bus with a CAN communication cable, the controller sends data packets over the shared CAN bus with each joint actuator having its own unique ID stored in its memory and local motor control ensuring it only reacts to commands addressed to it.
+
+The main advantage of the system is reducing cable clutter due to the lower wire bulk, as only one central cable is needed. Additionally, scalability is more accessible given that the system does not need to be rewired in order to add a device to the end of the daisy chain.
+
+However, due to the single connection along the chain, any one intermediate disconnecting will disconnect devices further down the chain. 
 
